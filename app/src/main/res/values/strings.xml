@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Victoria Flynn - Contacts Address Book</string>
+    <string name="txt_category">A</string>
+    <string name="btn_details">View Details</string>
+
+    <string name="txt_address">Address</string>
+    <string name="txt_phone">Phone Number</string>
+    <string name="txt_email">Email Address</string>
+
+    <string name="txt_name1">Alex Adams</string>
+    <string name="txt_address1">7 Procrastination Pl.</string>
+    <string name="txt_phone1">(808) 555-0101</string>
+    <string name="txt_email1">alex@example.com</string>
+    <string name="description1">Photo of Alex Adams</string>
+
+    <string name="txt_name2">Ashley Anderson</string>
+    <string name="txt_address2">13 Bad Decision Blvd.</string>
+    <string name="txt_phone2">(808) 555-0102</string>
+    <string name="txt_email2">ashley@example.com</string>
+    <string name="description2">Photo of Ashley Anderson</string>
+</resources>

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".AlexActivity">
+
+    <ImageView
+        android:id="@+id/imgAlex"
+        android:layout_width="180dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="34dp"
+        android:layout_marginEnd="96dp"
+        android:layout_marginBottom="29dp"
+        android:contentDescription="@string/description1"
+        android:scaleType="fitCenter"
+        app:layout_constraintBottom_toTopOf="@+id/txtAlexName"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/img_alex" />
+
+    <TextView
+        android:id="@+id/txtAlexEmail"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="211dp"
+        android:text="@string/txt_email1"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="@+id/lblEmail"
+        app:layout_constraintTop_toBottomOf="@+id/lblEmail" />
+
+    <TextView
+        android:id="@+id/txtAlexName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="23dp"
+        android:layout_marginBottom="65dp"
+        android:text="@string/txt_name1"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/lblAddress"
+        app:layout_constraintStart_toStartOf="@+id/imgAlex"
+        app:layout_constraintTop_toBottomOf="@+id/imgAlex" />
+
+    <TextView
+        android:id="@+id/lblAddress"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="77dp"
+        android:layout_marginBottom="7dp"
+        android:text="@string/txt_address"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/txtAlexAddress"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/txtAlexName" />
+
+    <TextView
+        android:id="@+id/txtAlexAddress"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="6dp"
+        android:text="@string/txt_address1"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toTopOf="@+id/lblPhone"
+        app:layout_constraintStart_toStartOf="@+id/lblAddress"
+        app:layout_constraintTop_toBottomOf="@+id/lblAddress" />
+
+    <TextView
+        android:id="@+id/lblPhone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="7dp"
+        android:text="@string/txt_phone"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/txtAlexPhone"
+        app:layout_constraintStart_toStartOf="@+id/txtAlexAddress"
+        app:layout_constraintTop_toBottomOf="@+id/txtAlexAddress" />
+
+    <TextView
+        android:id="@+id/txtAlexPhone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp"
+        android:text="@string/txt_phone1"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toTopOf="@+id/lblEmail"
+        app:layout_constraintStart_toStartOf="@+id/lblPhone"
+        app:layout_constraintTop_toBottomOf="@+id/lblPhone" />
+
+    <TextView
+        android:id="@+id/lblEmail"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:text="@string/txt_email"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/txtAlexEmail"
+        app:layout_constraintStart_toStartOf="@+id/txtAlexPhone"
+        app:layout_constraintTop_toBottomOf="@+id/txtAlexPhone" />
+</androidx.constraintlayout.widget.ConstraintLayout>

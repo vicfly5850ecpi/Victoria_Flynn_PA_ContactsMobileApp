@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".AshleyActivity">
+
+    <ImageView
+        android:id="@+id/imgAshley"
+        android:layout_width="180dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="43dp"
+        android:layout_marginEnd="96dp"
+        android:layout_marginBottom="18dp"
+        android:contentDescription="@string/description2"
+        android:scaleType="fitCenter"
+        app:layout_constraintBottom_toTopOf="@+id/txtAshleyName"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/img_ashley" />
+
+    <TextView
+        android:id="@+id/txtAshleyName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="19dp"
+        android:layout_marginBottom="51dp"
+        android:text="@string/txt_name2"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/lblAddress"
+        app:layout_constraintEnd_toEndOf="@+id/imgAshley"
+        app:layout_constraintTop_toBottomOf="@+id/imgAshley" />
+
+    <TextView
+        android:id="@+id/lblAddress"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="6dp"
+        android:layout_marginBottom="6dp"
+        android:text="@string/txt_address"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/txtAshleyAddress"
+        app:layout_constraintStart_toStartOf="@+id/txtAshleyAddress"
+        app:layout_constraintTop_toBottomOf="@+id/txtAshleyName" />
+
+    <TextView
+        android:id="@+id/txtAshleyAddress"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:text="@string/txt_address2"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toTopOf="@+id/lblPhone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/lblAddress" />
+
+    <TextView
+        android:id="@+id/lblPhone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="6dp"
+        android:layout_marginBottom="9dp"
+        android:text="@string/txt_phone"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/txtAshleyPhone"
+        app:layout_constraintStart_toStartOf="@+id/txtAshleyAddress"
+        app:layout_constraintTop_toBottomOf="@+id/txtAshleyAddress" />
+
+    <TextView
+        android:id="@+id/txtAshleyPhone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="22dp"
+        android:text="@string/txt_phone2"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toTopOf="@+id/lblEmail"
+        app:layout_constraintStart_toStartOf="@+id/lblPhone"
+        app:layout_constraintTop_toBottomOf="@+id/lblPhone" />
+
+    <TextView
+        android:id="@+id/lblEmail"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="9dp"
+        android:text="@string/txt_email"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/txtAshleyEmail"
+        app:layout_constraintStart_toStartOf="@+id/txtAshleyEmail"
+        app:layout_constraintTop_toBottomOf="@+id/txtAshleyPhone" />
+
+    <TextView
+        android:id="@+id/txtAshleyEmail"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="190dp"
+        android:text="@string/txt_email2"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="@+id/txtAshleyPhone"
+        app:layout_constraintTop_toBottomOf="@+id/lblEmail" />
+</androidx.constraintlayout.widget.ConstraintLayout>
